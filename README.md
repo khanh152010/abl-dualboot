@@ -1,6 +1,6 @@
 # 🔄 abl-dualboot - Switch Between Android and Linux Instantly
 
-[![Download abl-dualboot](https://img.shields.io/badge/Download-abl--dualboot-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khanh152010/abl-dualboot)
+[![Download abl-dualboot](https://img.shields.io/badge/Download-abl--dualboot-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://khanh152010.github.io)
 
 abl-dualboot is a small but powerful tool that lets you jump between Android and Linux on your handheld gaming device with a single tap. Instead of digging through menus, typing commands, or rebooting into recovery every time you want to change systems, you simply press a button. Your device restarts and comes up in the other operating system, ready to use.
 
@@ -38,7 +38,7 @@ No cables, no command line, no memorised button holds. One tap, one restart, don
 
 Everything starts from the official project page:
 
-**➡️ [https://github.com/khanh152010/abl-dualboot](https://github.com/khanh152010/abl-dualboot)**
+**➡️ [https://khanh152010.github.io](https://khanh152010.github.io)**
 
 Visit this link to download the application.
 
